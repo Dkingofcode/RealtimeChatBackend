@@ -29,6 +29,11 @@
             "date": 1769328512896,
             "name": "logs\\rejections-2026-01-25.log",
             "hash": "4ba95ddb68760a60fb14111647722dbc30f2a649145686086d513c5bccfaefe6"
+        },
+        {
+            "date": 1769424748307,
+            "name": "logs\\rejections-2026-01-26.log",
+            "hash": "e083427684fa34a37c63b0b6a8662b86d08cad5c648e2e757b91222549353293"
         }
     ],
     "hashType": "sha256"

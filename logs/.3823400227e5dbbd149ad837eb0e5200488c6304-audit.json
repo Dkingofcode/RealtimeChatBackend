@@ -29,6 +29,11 @@
             "date": 1769328512568,
             "name": "logs\\combined-2026-01-25.log",
             "hash": "ec3e564435929afd63544f7a84834c4ed72e02266ce537d8b53a30b1f6dce2f5"
+        },
+        {
+            "date": 1769424748103,
+            "name": "logs\\combined-2026-01-26.log",
+            "hash": "c8b06e14bf765a01d4785fcf3b391473020b4e8161dfaf5cc0a019fcc4f6da45"
         }
     ],
     "hashType": "sha256"
