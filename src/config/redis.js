@@ -11,11 +11,7 @@ async function connectRedis() {
   }
 
   client = createClient({
-    url: process.env.REDIS_URL,
-    socket: {
-      tls: true,
-      rejectUnauthorized: false
-    }
+    url: process.env.REDIS_URL,   // ✅ Railway connection string
   });
 
   client.on("connect", () => {
@@ -26,12 +22,7 @@ async function connectRedis() {
     console.error("❌ Redis Client Error:", err.message);
   });
 
-  try {
-    await client.connect();
-  } catch (err) {
-    console.error("❌ Initial Redis connection failed:", err.message);
-  }
-
+  await client.connect();
   return client;
 }
 
