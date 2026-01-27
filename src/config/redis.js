@@ -1,19 +1,25 @@
-const { createClient } = require('redis');
+const { createClient } = require("redis");
+
 let client;
 
 async function connectRedis() {
   if (client) return client;
 
+  if (!process.env.REDIS_URL) {
+    console.warn("⚠️ REDIS_URL not found. Redis disabled.");
+    return null;
+  }
+
   client = createClient({
-    socket: {
-      host: process.env.REDIS_HOST,
-      port: process.env.REDIS_PORT,
-      reconnectStrategy: false, // ⛔ stop infinite spam
-    },
+    url: process.env.REDIS_URL,   // ✅ Railway connection string
   });
 
-  client.on('error', (err) => {
-    console.error('Redis Client Error:', err.message);
+  client.on("connect", () => {
+    console.log("✅ Redis connected");
+  });
+
+  client.on("error", (err) => {
+    console.error("❌ Redis Client Error:", err.message);
   });
 
   await client.connect();
