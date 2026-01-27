@@ -105,7 +105,7 @@ require('dotenv').config();
 
 const io = new Server(server, {
   cors: {
-    origin: ['https://realtimechatbackend-mk7m.onrender.com'],
+    origin: ['https://react-chat-app-ten-nu.vercel.app'],
     credentials: true,
   }
 });
