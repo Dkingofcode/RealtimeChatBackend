@@ -17,7 +17,7 @@ app.use(helmet());
 // CORS
 app.use(
   cors({
-    origin: ['http://localhost:5173'],
+    origin: ['https://react-chat-app-ten-nu.vercel.app'],
     credentials: true,
   })
 );
